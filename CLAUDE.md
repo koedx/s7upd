@@ -5,8 +5,9 @@ The user's global workflow is canonical in koedx/dotfiles `docs/workflow/` and a
 - Candidates for the global rules or reference files (a new preference, glossary, wordlist or proper-name entry): when the user agrees, attach koedx/dotfiles and commit one fragment, `docs/inbox/s7upd-<UTC timestamp>.md`, to `main` (format in `docs/inbox/README.md`), editing nothing else.
 
 ## s7upd
-- An app updater for the Keefe Score 7T tablets (Jetpack Compose). APKs build in GitHub Actions only (no Gradle toolchain on the tablet).
-- Application id: `com.softfog.s7upd`. Never change it without asking the user.
-- Signing keys are managed in OpenKeychain; never commit keys or passwords.
+- Purpose: InExact's companion: an updater and customer fleet manager specific to the Keefe Score 7T. Revived 2026-12-13 as its own project (a merge with softfog may come later, not now).
+- What sets it apart: a resilient package manager model with no single point of failure: a cryptographically enforced allowlist of packages, with updates that can arrive online or out of band (censorship-resistant transport). Updating code from softfog core may be adapted; the trust and transport model is s7upd's own.
+- Follows all the user's app patterns (`/rules/apps.md`): spec workflow, version HUD, update channels, changelog, softfog core as a submodule. The spec (`docs/`) is still to be written.
+- APKs build in GitHub Actions only (no Gradle toolchain on the tablet). Signing keys are managed in OpenKeychain; never commit keys or passwords.
 - Roadmap items recorded so far: a clock sanity check (the tablets can reset to ~2024 when the battery runs flat), light/dark theme following the system, and a small marketplace for gated helper APKs or modules.
-- REVIEW: last pushed 2026-09-23. The in-app updater now lives in softfog core (koedx/softfog), and newer apps use the `app.softfog.*` namespace. Ask the user whether s7upd is revived, merged or archived before building on it.
+- REVIEW: application id is `com.softfog.s7upd`; newer apps use `app.softfog.*`. Ask the user before changing it.
