@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.softfog.s7upd"
+    namespace = "app.softfog.s7upd"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.softfog.s7upd"
+        applicationId = "app.softfog.s7upd"
         minSdk = 29
         targetSdk = 34
         versionCode = 1

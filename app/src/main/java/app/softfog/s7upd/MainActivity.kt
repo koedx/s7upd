@@ -1,4 +1,4 @@
-package com.softfog.s7upd
+package app.softfog.s7upd
 
 import android.os.Bundle
 import android.widget.TextView
